@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hossein Madani
 
-<!--
-**H-Madani/H-Madani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Accounting · Tax · Insurance**
 
-Here are some ideas to get you started:
+I supervise accounting work across tax and insurance. I’m interested in automating recurring accounting tasks and building dashboards that make financial data easier to review and act on.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I’m exploring
+
+| Area | Focus |
+| :--- | :--- |
+| Accounting automation | Reconciliation, recurring reports, and data validation |
+| Finance dashboards | Clear views of balances, exceptions, and month-end trends |
+| Reproducible reporting | Documented inputs, definitions, and checks |
+
+### First portfolio project idea
+
+A reconciliation dashboard built with synthetic data: a summary of matched and unmatched transactions, with an exception report for follow-up. I don’t use company or client records in public examples.
