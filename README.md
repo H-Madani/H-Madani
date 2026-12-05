@@ -1,8 +1,8 @@
 # Hossein Madani
 
-**Accounting · Tax · Insurance**
+**Accounting Supervisor (Tax & SSO) · Khodro45**
 
-I supervise accounting work across tax and insurance. I’m interested in automating recurring accounting tasks and building dashboards that make financial data easier to review and act on.
+I supervise accounting work across tax and social security. I’m interested in automating recurring accounting tasks and building dashboards that make financial data easier to review and act on.
 
 ### What I’m exploring
 
